@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using TP_1_PROGRAMACION_II.Models;
 using TP_1_PROGRAMACION_II.Services;
-
+using TP_1_PROGRAMACION_II.Helpers;
 namespace TP_1_PROGRAMACION_II.Forms
 {
     public partial class ClientesForm : Form
@@ -22,9 +22,10 @@ namespace TP_1_PROGRAMACION_II.Forms
         private void ConfigurarFormulario()
         {
             this.Text = "Gestión de Clientes";
-            this.Size = new Size(1000, 700);
-            this.StartPosition = FormStartPosition.CenterScreen;
-            this.MinimumSize = new Size(800, 600);
+            // ✅ USAR HELPER PARA TAMAÑO RESPONSIVO
+            FormSizeHelper.ConfigurarFormularioListado(this);
+            // ✅ USAR HELPER PARA TAMAÑO RESPONSIVO
+            FormSizeHelper.ConfigurarFormularioListado(this);
 
             // Configurar DataGridView
             dgvClientes.AutoGenerateColumns = false;

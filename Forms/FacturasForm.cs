@@ -25,7 +25,8 @@ namespace TP_1_PROGRAMACION_II.Forms
             this.Text = "Gestión de Facturas";
             FormSizeHelper.ConfigurarFormularioListado(this);
 
-            // Configurar DataGridView
+       
+            // Resto de configuración...
             dgvFacturas.AutoGenerateColumns = false;
             dgvFacturas.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvFacturas.MultiSelect = false;
