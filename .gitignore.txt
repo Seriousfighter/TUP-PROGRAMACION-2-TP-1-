@@ -1,0 +1,50 @@
+## Archivos generados por Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Archivos de build
+bin/
+obj/
+out/
+
+## Configuración local
+*.dbmdl
+*.vscode/
+*.DS_Store
+*.sln.ide
+
+## Archivos de paquete NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+
+## Archivos de lock y restore
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Configuración de Rider
+.idea/
+
+## Archivos de sistema
+Thumbs.db
+desktop.ini
+
+## Archivos de publicación
+.publish/
+
+## Archivos de logs
+*.log
+
+## Archivos de test results
+TestResults/
+
+## Archivos generados por Windows Forms Designer
+*.Designer.cs
+
+## Configuración de usuario
+*.launchSettings.json
