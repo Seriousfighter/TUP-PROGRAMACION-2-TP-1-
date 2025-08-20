@@ -414,6 +414,12 @@ namespace TP_1_PROGRAMACION_II.Forms
         {
             cmbCliente.Focus();
         }
+
+        private void Emitir_Click(object sender, EventArgs e)
+        {
+            //TODO impementar emitir factura
+            
+        }
     }
 
     // Clase auxiliar para mostrar nombres en el DataGridView

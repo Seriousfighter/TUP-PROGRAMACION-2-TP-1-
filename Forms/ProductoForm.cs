@@ -349,6 +349,7 @@ namespace TP_1_PROGRAMACION_II.Forms
         {
             CargarCategorias();
             txtBuscar.Focus();
+            CargarProductos();
         }
 
         private void CargarCategorias()
@@ -363,6 +364,16 @@ namespace TP_1_PROGRAMACION_II.Forms
                 cmbCategoria.Items.Add(categoria);
             }
             cmbCategoria.SelectedIndex = 0;
+        }
+
+        private void etiqueta1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void etiqueta2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
