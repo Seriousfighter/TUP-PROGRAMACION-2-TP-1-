@@ -414,6 +414,90 @@ namespace TP_1_PROGRAMACION_II.Forms
         {
             cmbCliente.Focus();
         }
+
+        private void Emitir_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                // Validar que haya datos para emitir
+                if (_esEdicion && _facturaActual != null)
+                {
+                    // Emitir factura existente
+                    EmitirFactura(_facturaActual);
+                }
+                else if (!_esEdicion && _detallesTemporales.Count > 0 && cmbCliente.SelectedIndex > 0)
+                {
+                    // Emitir factura temporal (sin guardar)
+                    var facturaTemp = CrearFacturaDesdeFormulario();
+                    EmitirFactura(facturaTemp);
+                }
+                else
+                {
+                    MessageBox.Show("No hay datos suficientes para emitir la factura.\nAsegúrese de seleccionar un cliente y agregar productos.",
+                        "Información", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al emitir factura: {ex.Message}", "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void EmitirFactura(Factura factura)
+        {
+            //reemplazar por api en su momento
+            var mensaje = new System.Text.StringBuilder();
+
+            // Encabezado de la factura
+            mensaje.AppendLine("==========================================");
+            mensaje.AppendLine("               FACTURA");
+            mensaje.AppendLine("==========================================");
+            mensaje.AppendLine();
+
+            // Información de la factura
+            mensaje.AppendLine($"Factura N°: {(factura.Id > 0 ? factura.Id.ToString() : "BORRADOR")}");
+            mensaje.AppendLine($"Fecha: {factura.Fecha:dd/MM/yyyy HH:mm}");
+            mensaje.AppendLine($"Estado: {factura.Estado}");
+            mensaje.AppendLine();
+
+            // Información del cliente
+            mensaje.AppendLine("CLIENTE:");
+            mensaje.AppendLine($"  Nombre: {factura.Cliente?.Nombre ?? "Cliente no encontrado"}");
+            if (factura.Cliente != null)
+            {
+                mensaje.AppendLine($"  Email: {factura.Cliente.Email}");
+                mensaje.AppendLine($"  Teléfono: {factura.Cliente.Telefono}");
+                mensaje.AppendLine($"  Dirección: {factura.Cliente.Direccion}");
+            }
+            mensaje.AppendLine();
+
+            // Detalle de productos
+            mensaje.AppendLine("DETALLE DE PRODUCTOS:");
+            mensaje.AppendLine("------------------------------------------");
+            mensaje.AppendLine("Producto                    Cant.  Precio Unit.    Subtotal");
+            mensaje.AppendLine("------------------------------------------");
+
+            foreach (var detalle in factura.Detalles)
+            {
+                var nombreProducto = detalle.Producto?.Nombre ?? "Producto no encontrado";
+                // Limitar el nombre del producto a 25 caracteres para el formato
+                if (nombreProducto.Length > 25)
+                {
+                    nombreProducto = nombreProducto.Substring(0, 22) + "...";
+                }
+
+                mensaje.AppendLine($"{nombreProducto,-25} {detalle.Cantidad,4}  {detalle.PrecioUnitario,12:C2}  {detalle.Subtotal,12:C2}");
+            }
+
+            mensaje.AppendLine("------------------------------------------");
+            mensaje.AppendLine($"{"TOTAL:",37} {factura.Total,12:C2}");
+            mensaje.AppendLine("==========================================");
+
+            // Mostrar la factura en un MessageBox
+            MessageBox.Show(mensaje.ToString(), "Factura Emitida",
+                MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
     }
 
     // Clase auxiliar para mostrar nombres en el DataGridView
