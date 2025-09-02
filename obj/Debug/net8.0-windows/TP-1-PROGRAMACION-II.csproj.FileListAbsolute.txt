@@ -147,3 +147,4 @@ C:\Users\Alan\Desktop\PROPIO\TUP\1er año\Programacion 2\TP-1-PROGRAMACION-II\TP
 C:\Users\Alan\Desktop\PROPIO\TUP\1er año\Programacion 2\TP-1-PROGRAMACION-II\TP-1-PROGRAMACION-II\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
 C:\Users\Alan\Desktop\PROPIO\TUP\1er año\Programacion 2\TP-1-PROGRAMACION-II\TP-1-PROGRAMACION-II\obj\Debug\net8.0-windows\TP-1-PROGRAMACION-II.csproj.AssemblyReference.cache
 C:\Users\Alan\Desktop\PROPIO\TUP\1er año\Programacion 2\TP-1-PROGRAMACION-II\TP-1-PROGRAMACION-II\obj\Debug\net8.0-windows\TP-1-PRO.13C42AA8.Up2Date
+C:\Users\Alan\Desktop\PROPIO\TUP\1er año\Programacion 2\TP-1-PROGRAMACION-II\TP-1-PROGRAMACION-II\obj\Debug\net8.0-windows\TP-1-PROGRAMACION-II.sourcelink.json

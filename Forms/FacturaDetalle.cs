@@ -306,7 +306,7 @@ namespace TP_1_PROGRAMACION_II.Forms
         private void ActualizarTotal()
         {
             var total = _detallesTemporales.Sum(d => d.Subtotal);
-            lblTotal.Text = $"TOTAL: {total:C2}";
+            lblTotal.Text = $"TOTAL: $ {total}";
 
             // Crear lista con nombres de productos para el DataGridView
             var detallesConNombres = _detallesTemporales.Select(d => new FacturaDetalleView
@@ -498,6 +498,8 @@ namespace TP_1_PROGRAMACION_II.Forms
             MessageBox.Show(mensaje.ToString(), "Factura Emitida",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
+       
     }
 
     // Clase auxiliar para mostrar nombres en el DataGridView

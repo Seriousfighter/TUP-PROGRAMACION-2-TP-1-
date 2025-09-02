@@ -1,5 +1,7 @@
 ﻿using TP_1_PROGRAMACION_II.Models;
-
+/*
+ totalmente incesceraio para esto tener interface. 
+ */
 namespace TP_1_PROGRAMACION_II.Services
 {
     public interface IClienteService

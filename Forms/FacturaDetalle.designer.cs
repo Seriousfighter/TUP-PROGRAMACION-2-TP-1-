@@ -36,9 +36,9 @@
             panel3 = new Panel();
             lblTotal = new Label();
             panel4 = new Panel();
+            Emitir = new Button();
             btnCancelar = new Button();
             btnGuardar = new Button();
-            Emitir = new Button();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             groupBox2.SuspendLayout();
@@ -55,7 +55,7 @@
             panel1.Controls.Add(lblTitulo);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
-            panel1.Margin = new Padding(4, 4, 4, 4);
+            panel1.Margin = new Padding(4);
             panel1.Name = "panel1";
             panel1.Size = new Size(1125, 75);
             panel1.TabIndex = 0;
@@ -79,7 +79,7 @@
             panel2.Controls.Add(groupBox1);
             panel2.Dock = DockStyle.Top;
             panel2.Location = new Point(0, 75);
-            panel2.Margin = new Padding(4, 4, 4, 4);
+            panel2.Margin = new Padding(4);
             panel2.Name = "panel2";
             panel2.Size = new Size(1125, 225);
             panel2.TabIndex = 1;
@@ -96,9 +96,9 @@
             groupBox2.Controls.Add(lblProducto);
             groupBox2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             groupBox2.Location = new Point(575, 25);
-            groupBox2.Margin = new Padding(4, 4, 4, 4);
+            groupBox2.Margin = new Padding(4);
             groupBox2.Name = "groupBox2";
-            groupBox2.Padding = new Padding(4, 4, 4, 4);
+            groupBox2.Padding = new Padding(4);
             groupBox2.Size = new Size(525, 188);
             groupBox2.TabIndex = 1;
             groupBox2.TabStop = false;
@@ -111,7 +111,7 @@
             btnQuitarProducto.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnQuitarProducto.ForeColor = Color.White;
             btnQuitarProducto.Location = new Point(288, 131);
-            btnQuitarProducto.Margin = new Padding(4, 4, 4, 4);
+            btnQuitarProducto.Margin = new Padding(4);
             btnQuitarProducto.Name = "btnQuitarProducto";
             btnQuitarProducto.Size = new Size(150, 38);
             btnQuitarProducto.TabIndex = 7;
@@ -126,7 +126,7 @@
             btnAgregarProducto.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnAgregarProducto.ForeColor = Color.White;
             btnAgregarProducto.Location = new Point(125, 131);
-            btnAgregarProducto.Margin = new Padding(4, 4, 4, 4);
+            btnAgregarProducto.Margin = new Padding(4);
             btnAgregarProducto.Name = "btnAgregarProducto";
             btnAgregarProducto.Size = new Size(150, 38);
             btnAgregarProducto.TabIndex = 6;
@@ -160,7 +160,7 @@
             // 
             nudCantidad.Font = new Font("Segoe UI", 9F);
             nudCantidad.Location = new Point(125, 84);
-            nudCantidad.Margin = new Padding(4, 4, 4, 4);
+            nudCantidad.Margin = new Padding(4);
             nudCantidad.Maximum = new decimal(new int[] { 999, 0, 0, 0 });
             nudCantidad.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nudCantidad.Name = "nudCantidad";
@@ -184,7 +184,7 @@
             cmbProducto.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbProducto.Font = new Font("Segoe UI", 9F);
             cmbProducto.Location = new Point(125, 34);
-            cmbProducto.Margin = new Padding(4, 4, 4, 4);
+            cmbProducto.Margin = new Padding(4);
             cmbProducto.Name = "cmbProducto";
             cmbProducto.Size = new Size(374, 33);
             cmbProducto.TabIndex = 1;
@@ -209,9 +209,9 @@
             groupBox1.Controls.Add(lblCliente);
             groupBox1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             groupBox1.Location = new Point(25, 25);
-            groupBox1.Margin = new Padding(4, 4, 4, 4);
+            groupBox1.Margin = new Padding(4);
             groupBox1.Name = "groupBox1";
-            groupBox1.Padding = new Padding(4, 4, 4, 4);
+            groupBox1.Padding = new Padding(4);
             groupBox1.Size = new Size(525, 150);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
@@ -221,7 +221,7 @@
             // 
             dtpFecha.Font = new Font("Segoe UI", 9F);
             dtpFecha.Location = new Point(125, 90);
-            dtpFecha.Margin = new Padding(4, 4, 4, 4);
+            dtpFecha.Margin = new Padding(4);
             dtpFecha.Name = "dtpFecha";
             dtpFecha.Size = new Size(249, 31);
             dtpFecha.TabIndex = 3;
@@ -242,7 +242,7 @@
             cmbCliente.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbCliente.Font = new Font("Segoe UI", 9F);
             cmbCliente.Location = new Point(125, 40);
-            cmbCliente.Margin = new Padding(4, 4, 4, 4);
+            cmbCliente.Margin = new Padding(4);
             cmbCliente.Name = "cmbCliente";
             cmbCliente.Size = new Size(374, 33);
             cmbCliente.TabIndex = 1;
@@ -264,11 +264,12 @@
             dgvDetalles.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvDetalles.Dock = DockStyle.Fill;
             dgvDetalles.Location = new Point(0, 300);
-            dgvDetalles.Margin = new Padding(4, 4, 4, 4);
+            dgvDetalles.Margin = new Padding(4);
             dgvDetalles.Name = "dgvDetalles";
             dgvDetalles.RowHeadersWidth = 51;
             dgvDetalles.Size = new Size(1125, 438);
             dgvDetalles.TabIndex = 2;
+            
             // 
             // panel3
             // 
@@ -276,7 +277,7 @@
             panel3.Controls.Add(lblTotal);
             panel3.Dock = DockStyle.Bottom;
             panel3.Location = new Point(0, 738);
-            panel3.Margin = new Padding(4, 4, 4, 4);
+            panel3.Margin = new Padding(4);
             panel3.Name = "panel3";
             panel3.Size = new Size(1125, 62);
             panel3.TabIndex = 3;
@@ -301,40 +302,10 @@
             panel4.Controls.Add(btnGuardar);
             panel4.Dock = DockStyle.Bottom;
             panel4.Location = new Point(0, 800);
-            panel4.Margin = new Padding(4, 4, 4, 4);
+            panel4.Margin = new Padding(4);
             panel4.Name = "panel4";
             panel4.Size = new Size(1125, 75);
             panel4.TabIndex = 4;
-            // 
-            // btnCancelar
-            // 
-            btnCancelar.BackColor = Color.FromArgb(149, 165, 166);
-            btnCancelar.FlatStyle = FlatStyle.Flat;
-            btnCancelar.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            btnCancelar.ForeColor = Color.White;
-            btnCancelar.Location = new Point(1012, 19);
-            btnCancelar.Margin = new Padding(4, 4, 4, 4);
-            btnCancelar.Name = "btnCancelar";
-            btnCancelar.Size = new Size(188, 44);
-            btnCancelar.TabIndex = 1;
-            btnCancelar.Text = "❌ Cancelar";
-            btnCancelar.UseVisualStyleBackColor = false;
-            btnCancelar.Click += btnCancelar_Click;
-            // 
-            // btnGuardar
-            // 
-            btnGuardar.BackColor = Color.FromArgb(231, 76, 60);
-            btnGuardar.FlatStyle = FlatStyle.Flat;
-            btnGuardar.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            btnGuardar.ForeColor = Color.White;
-            btnGuardar.Location = new Point(812, 19);
-            btnGuardar.Margin = new Padding(4, 4, 4, 4);
-            btnGuardar.Name = "btnGuardar";
-            btnGuardar.Size = new Size(188, 44);
-            btnGuardar.TabIndex = 0;
-            btnGuardar.Text = "💾 Guardar";
-            btnGuardar.UseVisualStyleBackColor = false;
-            btnGuardar.Click += btnGuardar_Click;
             // 
             // Emitir
             // 
@@ -351,6 +322,36 @@
             Emitir.UseVisualStyleBackColor = false;
             Emitir.Click += Emitir_Click;
             // 
+            // btnCancelar
+            // 
+            btnCancelar.BackColor = Color.FromArgb(149, 165, 166);
+            btnCancelar.FlatStyle = FlatStyle.Flat;
+            btnCancelar.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnCancelar.ForeColor = Color.White;
+            btnCancelar.Location = new Point(1012, 19);
+            btnCancelar.Margin = new Padding(4);
+            btnCancelar.Name = "btnCancelar";
+            btnCancelar.Size = new Size(188, 44);
+            btnCancelar.TabIndex = 1;
+            btnCancelar.Text = "❌ Cancelar";
+            btnCancelar.UseVisualStyleBackColor = false;
+            btnCancelar.Click += btnCancelar_Click;
+            // 
+            // btnGuardar
+            // 
+            btnGuardar.BackColor = Color.FromArgb(231, 76, 60);
+            btnGuardar.FlatStyle = FlatStyle.Flat;
+            btnGuardar.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            btnGuardar.ForeColor = Color.White;
+            btnGuardar.Location = new Point(812, 19);
+            btnGuardar.Margin = new Padding(4);
+            btnGuardar.Name = "btnGuardar";
+            btnGuardar.Size = new Size(188, 44);
+            btnGuardar.TabIndex = 0;
+            btnGuardar.Text = "💾 Guardar";
+            btnGuardar.UseVisualStyleBackColor = false;
+            btnGuardar.Click += btnGuardar_Click;
+            // 
             // FacturaDetalleForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -361,7 +362,7 @@
             Controls.Add(panel4);
             Controls.Add(panel2);
             Controls.Add(panel1);
-            Margin = new Padding(4, 4, 4, 4);
+            Margin = new Padding(4);
             Name = "FacturaDetalleForm";
             Text = "Detalle de Factura";
             Load += FacturaDetalleForm_Load;
