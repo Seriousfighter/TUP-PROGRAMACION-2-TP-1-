@@ -25,7 +25,7 @@ namespace TP_1_PROGRAMACION_II.Forms
             this.Text = "Gestión de Facturas";
             FormSizeHelper.ConfigurarFormularioListado(this);
 
-       
+
             // Resto de configuración...
             dgvFacturas.AutoGenerateColumns = false;
             dgvFacturas.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -81,7 +81,7 @@ namespace TP_1_PROGRAMACION_II.Forms
                 Width = 120,
                 DefaultCellStyle = new DataGridViewCellStyle
                 {
-                    Format = "C2",
+                    Format = "$#,##0.00",
                     Alignment = DataGridViewContentAlignment.MiddleRight
                 }
             });
@@ -102,6 +102,7 @@ namespace TP_1_PROGRAMACION_II.Forms
                 Width = 80,
                 DefaultCellStyle = new DataGridViewCellStyle
                 {
+                    
                     Alignment = DataGridViewContentAlignment.MiddleCenter
                 }
             });
@@ -155,7 +156,7 @@ namespace TP_1_PROGRAMACION_II.Forms
             var facturasHoy = facturas.Count(f => f.Fecha.Date == DateTime.Today);
 
             lblTotalFacturas.Text = $"Total facturas: {cantidadFacturas}";
-            lblTotalVentas.Text = $"Total ventas: {totalVentas:C2}";
+            lblTotalVentas.Text = $"Total ventas:$ {totalVentas}";
             lblFacturasHoy.Text = $"Facturas hoy: {facturasHoy}";
 
             // Estadísticas por estado
@@ -352,5 +353,7 @@ namespace TP_1_PROGRAMACION_II.Forms
         {
             // Configuración inicial
         }
+
+      
     }
 }

@@ -88,7 +88,7 @@ namespace TP_1_PROGRAMACION_II.Forms
                 Width = 120,
                 DefaultCellStyle = new DataGridViewCellStyle
                 {
-                    Format = "C2",
+                    Format = "$#,##0.00",
                     Alignment = DataGridViewContentAlignment.MiddleRight
                 },
                 ReadOnly = true
@@ -115,7 +115,7 @@ namespace TP_1_PROGRAMACION_II.Forms
                 Width = 120,
                 DefaultCellStyle = new DataGridViewCellStyle
                 {
-                    Format = "C2",
+                    Format = "$#,##0.00",
                     Alignment = DataGridViewContentAlignment.MiddleRight
                 },
                 ReadOnly = true
@@ -219,7 +219,7 @@ namespace TP_1_PROGRAMACION_II.Forms
         {
             if (cmbProducto.SelectedIndex > 0 && cmbProducto.SelectedItem is Producto producto)
             {
-                lblPrecioProducto.Text = $"Precio: {producto.Precio:C2}";
+                lblPrecioProducto.Text = $"Precio: {producto.Precio}";
                 lblStockProducto.Text = $"Stock: {producto.Stock}";
                 nudCantidad.Maximum = producto.Stock;
                 nudCantidad.Minimum = 1; // ✅ Asegurar que el mínimo es 1
