@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TP-1-PROGRAMACION-II")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+914342cccc16f87e42c86da54b9b1272279f0516")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd20b56648d746ab99a351344596a223412fd09c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TP-1-PROGRAMACION-II")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TP-1-PROGRAMACION-II")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
