@@ -9,7 +9,7 @@ using TP_1_PROGRAMACION_II.Models;
 
 namespace TP_1_PROGRAMACION_II.Services
 {
-    public class ClienteService : IClienteService
+    public class ClienteService //: IClienteService
     {
         public List<Cliente> ObtenerTodos()
         {
